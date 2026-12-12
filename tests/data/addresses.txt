@@ -1,0 +1,20 @@
+# Logical address trace for the MMU simulator
+# Format: [R|W] address   (decimal or 0x hex). Default operation = R.
+# Use with:  ./vmsim mmu -i tests/data/addresses.txt --page-size 256 --pages 64 -f 4 --tlb 2
+R 0x0000
+R 0x0010
+W 0x01F4
+R 0x0020
+R 0x0310
+W 0x0420
+R 0x0015
+R 0x0530
+R 0x0105
+R 0x0322
+W 0x0640
+R 0x0011
+R 0x0222
+R 0x0333
+R 0x0444
+R 1234
+R 99999

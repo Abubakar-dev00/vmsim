@@ -1,0 +1,3 @@
+# Classic reference string - Silberschatz, Operating System Concepts (Ch. 10)
+# Expected with 3 frames: FIFO = 15, LRU = 12, OPTIMAL = 9
+7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1

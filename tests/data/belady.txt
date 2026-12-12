@@ -1,0 +1,2 @@
+# Belady's anomaly string. FIFO: 3 frames = 9 faults, 4 frames = 10 faults
+1 2 3 4 1 2 5 1 2 3 4 5
